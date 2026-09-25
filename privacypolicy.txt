@@ -1,0 +1,193 @@
+# MultiBot Privacy Policy
+
+**Effective Date:** September 24, 2026  
+**Last Updated:** September 24, 2026
+
+This Privacy Policy explains how **MultiBot** (“MultiBot,” “the Bot,” “we,” “us,” or “our”) collects, uses, stores, and protects information when you use MultiBot through Discord or any website, dashboard, or service associated with MultiBot.
+
+By adding MultiBot to a Discord server, using its commands, or accessing its related services, you acknowledge this Privacy Policy.
+
+## 1. Information We May Collect
+
+MultiBot may collect and process certain information necessary to provide its features and services.
+
+Depending on which MultiBot features are used, this information may include:
+
+- Discord User IDs
+- Discord Server/Guild IDs
+- Discord Channel IDs
+- Discord Role IDs
+- Discord Message IDs
+- Discord usernames and display names
+- Server names and server configuration information
+- Command usage information
+- Bot configuration settings
+- Moderation actions and moderation-related records
+- Warning, mute, timeout, kick, or ban records
+- Ticket or support system information
+- User-selected preferences
+- Error logs and diagnostic information
+- Information voluntarily submitted through commands, forms, tickets, or the MultiBot dashboard
+
+MultiBot may temporarily process message content when necessary for a feature to function, such as moderation, automated responses, logging, filters, or commands.
+
+MultiBot does not intentionally collect passwords, payment card information, Social Security numbers, or other highly sensitive personal information.
+
+## 2. How We Use Information
+
+Information collected by MultiBot may be used to:
+
+- Provide MultiBot commands and features
+- Save server-specific settings and preferences
+- Provide moderation and administrative features
+- Operate ticket, logging, welcome, role, or utility systems
+- Authenticate users accessing a MultiBot web dashboard
+- Determine whether a user has permission to manage a Discord server
+- Troubleshoot errors and technical problems
+- Prevent abuse, spam, fraud, or misuse of MultiBot
+- Improve MultiBot's reliability, security, and functionality
+- Respond to support requests
+
+Information collected by MultiBot will not be used for unrelated purposes without updating this Privacy Policy where appropriate.
+
+## 3. Discord Authentication
+
+If MultiBot provides a website or dashboard using Discord OAuth2, Discord may provide MultiBot with basic account information after you authorize access.
+
+This information may include:
+
+- Your Discord User ID
+- Username
+- Avatar
+- Servers you belong to
+- Server permissions
+
+MultiBot uses this information to authenticate your account and determine which servers you are authorized to configure.
+
+Your Discord password is never provided to MultiBot.
+
+## 4. Information Sharing
+
+MultiBot does not sell or rent personal information.
+
+Information may be shared only when reasonably necessary to:
+
+- Operate MultiBot and its supporting services
+- Provide hosting, database, analytics, or infrastructure services
+- Investigate abuse or security incidents
+- Comply with applicable laws, legal processes, or lawful government requests
+- Protect the rights, safety, and security of MultiBot, its users, or others
+
+Third-party services used to operate MultiBot may process limited information according to their own privacy policies.
+
+## 5. Data Storage
+
+MultiBot may store information in databases, application logs, configuration files, or other storage systems necessary to operate the Bot.
+
+Stored information may include server settings, user IDs, moderation records, command settings, and other information required by enabled features.
+
+We attempt to collect and retain only information reasonably necessary to provide MultiBot's functionality.
+
+## 6. Data Retention
+
+Information is retained only for as long as reasonably necessary to provide MultiBot's services, maintain security, resolve disputes, enforce applicable rules, or satisfy legal obligations.
+
+Some information may be automatically deleted after a certain period.
+
+Server-specific information may also be deleted after MultiBot is removed from a Discord server, although some records may remain temporarily in backups, security logs, or moderation records.
+
+## 7. Data Deletion Requests
+
+Users and Discord server administrators may request deletion of information associated with them or their server where applicable.
+
+A request should include enough information to identify the relevant Discord account or server, such as:
+
+- Discord User ID
+- Discord Server ID
+- Description of the information you would like deleted
+
+Deletion requests may require verification to prevent unauthorized individuals from requesting deletion of another person's or server's information.
+
+Contact information for deletion requests is provided in the **Contact Us** section below.
+
+## 8. Server Administrator Responsibilities
+
+Discord server owners and administrators are responsible for how they configure and use MultiBot within their servers.
+
+Some MultiBot features may allow server administrators to log messages, moderation actions, member activity, or other server events.
+
+Server administrators are responsible for ensuring that their use of these features complies with applicable laws, Discord policies, and any disclosure requirements applicable to their community.
+
+## 9. Security
+
+Reasonable technical and organizational measures are used to protect information processed by MultiBot.
+
+However, no online service, database, or electronic storage system can guarantee absolute security.
+
+Users should avoid submitting sensitive personal information through MultiBot commands, tickets, forms, or other features unless specifically necessary.
+
+## 10. Children's Privacy
+
+MultiBot is intended to be used in accordance with Discord's Terms of Service and minimum-age requirements.
+
+MultiBot does not knowingly attempt to collect personal information from individuals who are not permitted to use Discord.
+
+If we become aware that prohibited information has been collected from an underage user, reasonable steps may be taken to remove that information.
+
+## 11. Third-Party Services
+
+MultiBot operates through Discord and may rely on third-party hosting, database, authentication, analytics, or infrastructure providers.
+
+Use of Discord is governed separately by Discord's own Terms of Service and Privacy Policy.
+
+MultiBot is not responsible for the privacy practices of third-party services.
+
+## 12. Cookies and Website Data
+
+If MultiBot provides a website or dashboard, the website may use cookies, sessions, or similar technologies to:
+
+- Keep users signed in
+- Maintain secure sessions
+- Remember preferences
+- Protect against unauthorized access
+- Improve website functionality
+
+Necessary authentication and security cookies may be required for the dashboard to function properly.
+
+## 13. Automated Processing
+
+MultiBot may automatically process Discord events, commands, messages, or server activity when required by an enabled feature.
+
+Examples may include:
+
+- Spam detection
+- Word or content filters
+- Automated moderation
+- Role assignment
+- Logging
+- Command processing
+- Welcome or goodbye messages
+
+Automated processing is performed to provide features configured by users or server administrators.
+
+## 14. Changes to This Privacy Policy
+
+This Privacy Policy may be updated periodically as MultiBot's features, services, or data practices change.
+
+When significant changes are made, the "Last Updated" date at the top of this Privacy Policy will be updated.
+
+Continued use of MultiBot after an updated Privacy Policy becomes effective constitutes acknowledgment of the revised policy.
+
+## 15. Contact Us
+
+If you have questions about this Privacy Policy, MultiBot's data practices, or would like to submit a data deletion request, contact the MultiBot development team through:
+
+**Discord Support Server:** [INSERT SUPPORT SERVER LINK]
+
+**Email:** [INSERT CONTACT EMAIL, IF APPLICABLE]
+
+**Website:** [INSERT MULTIBOT WEBSITE, IF APPLICABLE]
+
+---
+
+**MultiBot is an independent Discord bot and is not affiliated with, endorsed by, or officially associated with Discord Inc.**
